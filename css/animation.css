@@ -1,0 +1,825 @@
+
+/* =========================================
+   TYPEWRITER ANIMATION
+========================================= */
+
+.hero-role {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0 20px;
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.hero-role-label {
+    color: var(--text-primary, #17243b);
+    white-space: nowrap;
+}
+
+.typing-text {
+    position: relative;
+    display: inline-block;
+    min-height: 1.5em;
+    color: var(--primary, #356df3);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Blinking cursor */
+.typing-text::after {
+    content: "";
+    display: inline-block;
+    width: 2px;
+    height: 0.95em;
+    margin-left: 5px;
+    background: var(--primary, #356df3);
+    vertical-align: -2px;
+    animation: typingBlink 0.8s steps(2, start) infinite;
+}
+
+@keyframes typingBlink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Mobile alignment */
+@media (max-width: 600px) {
+    .hero-role {
+        justify-content: center;
+        gap: 6px;
+        font-size: 19px;
+    }
+
+    .typing-text {
+        white-space: normal;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .typing-text::after {
+        animation: none;
+    }
+}
+
+/* =========================================
+   VIGNAN PORTFOLIO - GLOBAL ANIMATIONS
+========================================= */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Global animation settings */
+:root {
+    --animation-speed: 0.7s;
+    --animation-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================================
+   KEYFRAMES
+========================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(45px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(-45px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes profileGlow {
+    0%, 100% {
+        box-shadow: 0 0 15px rgba(53, 109, 243, 0.12);
+    }
+    50% {
+        box-shadow: 0 0 35px rgba(53, 109, 243, 0.3);
+    }
+}
+
+@keyframes typingBlink {
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes rotateDecoration {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* =========================================
+   NAVIGATION ANIMATION
+========================================= */
+
+.navbar {
+    animation: fadeDown 0.7s var(--animation-ease) both;
+}
+
+.nav-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero-content {
+    animation: slideRight 0.9s var(--animation-ease) both;
+}
+
+.hero-content h1 {
+    animation: fadeUp 0.8s 0.15s var(--animation-ease) both;
+}
+
+.hero-role {
+    animation: fadeUp 0.8s 0.3s var(--animation-ease) both;
+}
+
+.hero-description {
+    animation: fadeUp 0.8s 0.45s var(--animation-ease) both;
+}
+
+.hero-buttons {
+    animation: fadeUp 0.8s 0.6s var(--animation-ease) both;
+}
+
+.hero-stats {
+    animation: fadeUp 0.8s 0.75s var(--animation-ease) both;
+}
+
+/* Profile picture */
+.hero-image-wrapper {
+    animation: slideLeft 1s var(--animation-ease) both;
+}
+
+.profile-image {
+    animation: float 5s ease-in-out infinite,
+               profileGlow 4s ease-in-out infinite;
+    transition: transform 0.4s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.04);
+}
+
+.profile-decoration {
+    animation: rotateDecoration 18s linear infinite;
+}
+
+/* =========================================
+   TYPEWRITER CURSOR
+========================================= */
+
+.typing-text::after {
+    content: "";
+    display: inline-block;
+    width: 2px;
+    height: 0.95em;
+    margin-left: 5px;
+    vertical-align: -2px;
+    background: var(--primary);
+    animation: typingBlink 0.8s steps(2, start) infinite;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading {
+    animation: fadeUp 0.8s var(--animation-ease) both;
+}
+
+.section-label {
+    transition: letter-spacing 0.3s ease;
+}
+
+.section-label:hover {
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   PROJECT CARDS
+========================================= */
+
+.project-card {
+    opacity: 0;
+    animation: fadeUp 0.7s var(--animation-ease) forwards;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.project-card:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.project-card:nth-child(2) {
+    animation-delay: 0.12s;
+}
+
+.project-card:nth-child(3) {
+    animation-delay: 0.19s;
+}
+
+.project-card:nth-child(4) {
+    animation-delay: 0.26s;
+}
+
+.project-card:nth-child(5) {
+    animation-delay: 0.33s;
+}
+
+.project-card:nth-child(6) {
+    animation-delay: 0.40s;
+}
+
+.project-card:hover {
+    transform: translateY(-9px);
+}
+
+.project-link {
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   SKILLS ANIMATION
+========================================= */
+
+.skill-card,
+.skill-item {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.skill-card:hover,
+.skill-item:hover {
+    transform: translateY(-6px);
+}
+
+/* =========================================
+   EXPERIENCE AND EDUCATION
+========================================= */
+
+.experience-card,
+.education-card,
+.certification-card {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.experience-card:hover,
+.education-card:hover,
+.certification-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(31, 52, 88, 0.1);
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button,
+.btn {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+button:active,
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* =========================================
+   SOCIAL ICONS
+========================================= */
+
+.social-links a,
+.social-icon {
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease;
+}
+
+.social-links a:hover,
+.social-icon:hover {
+    transform: translateY(-5px) rotate(5deg);
+    color: var(--primary);
+}
+
+/* =========================================
+   CHAT WIDGET
+========================================= */
+
+.chat-widget,
+.chat-container {
+    animation: fadeUp 0.5s var(--animation-ease) both;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    animation: fadeIn 1s ease both;
+}
+
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s var(--animation-ease),
+        transform 0.8s var(--animation-ease);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================
+   RESPONSIVE ANIMATION
+========================================= */
+
+@media (max-width: 768px) {
+    .hero-content,
+    .hero-image-wrapper {
+        animation-duration: 0.7s;
+    }
+
+    .project-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .profile-image {
+        animation: none;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* =========================================
+   ADVANCED PORTFOLIO ANIMATIONS
+========================================= */
+
+/* 1. Animated gradient text */
+.hero-content h1 {
+    background: linear-gradient(
+        110deg,
+        var(--text-primary, #17243b) 20%,
+        var(--primary, #356df3) 45%,
+        #76a5ff 60%,
+        var(--text-primary, #17243b) 80%
+    );
+    background-size: 220% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientShimmer 6s linear infinite;
+}
+
+@keyframes gradientShimmer {
+    to {
+        background-position: 220% center;
+    }
+}
+
+/* 2. Hero background glow */
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+    opacity: 0.13;
+}
+
+.hero::before {
+    top: 5%;
+    left: -100px;
+    background: #3977ed;
+    animation: ambientFloat 9s ease-in-out infinite alternate;
+}
+
+.hero::after {
+    right: -100px;
+    bottom: 0;
+    background: #62a5ff;
+    animation: ambientFloat 11s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes ambientFloat {
+    from {
+        transform: translate(0, 0) scale(0.9);
+    }
+    to {
+        transform: translate(50px, 35px) scale(1.2);
+    }
+}
+
+/* 3. Profile image glow and floating */
+.hero-image-wrapper {
+    perspective: 900px;
+}
+
+.profile-image {
+    border: 3px solid rgba(75, 130, 245, 0.5);
+    animation:
+        profileFloat 5s ease-in-out infinite,
+        profileGlow 4s ease-in-out infinite;
+    transition: transform 0.4s ease;
+}
+
+.profile-image:hover {
+    transform: rotateY(8deg) rotateX(5deg) scale(1.04);
+}
+
+@keyframes profileFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -12px;
+    }
+}
+
+/* 4. Decorative profile circle */
+.profile-decoration {
+    animation: rotateDecoration 20s linear infinite;
+}
+
+/* 5. Section heading underline */
+.section-heading h2 {
+    position: relative;
+    display: inline-block;
+}
+
+.section-heading h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    width: 55px;
+    height: 3px;
+    border-radius: 10px;
+    background: var(--primary, #356df3);
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+.section-heading:hover h2::after {
+    width: 100px;
+}
+
+/* 6. Project card 3D tilt foundation */
+.projects-grid {
+    perspective: 1200px;
+}
+
+.project-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.project-card:hover {
+    box-shadow: 0 20px 40px rgba(40, 75, 130, 0.15);
+}
+
+/* 7. Animated technology tags */
+.tech-tag {
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.tech-tag:hover {
+    transform: translateY(-4px) scale(1.05);
+}
+
+/* 8. Filter button animation */
+.filter-btn {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.filter-btn::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: rgba(53, 109, 243, 0.12);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+}
+
+.filter-btn:hover::before {
+    transform: scaleX(1);
+}
+
+/* 9. Button shine effect */
+.btn,
+.project-link {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::after,
+.project-link::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 45%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.22);
+    transform: rotate(25deg);
+    transition: left 0.6s ease;
+    pointer-events: none;
+}
+
+.btn:hover::after,
+.project-link:hover::after {
+    left: 150%;
+}
+
+/* 10. Timeline entrance */
+.timeline-item {
+    animation: fadeUp 0.8s var(--animation-ease) both;
+}
+
+.timeline-item:nth-child(even) {
+    animation-delay: 0.15s;
+}
+
+/* 11. Social icon bounce */
+.social-links a:hover,
+.social-icon:hover {
+    animation: socialBounce 0.5s ease;
+}
+
+@keyframes socialBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    35% {
+        transform: translateY(-7px);
+    }
+    65% {
+        transform: translateY(-3px);
+    }
+}
+
+/* 12. Scroll progress bar */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        #3977ed,
+        #76a5ff
+    );
+    box-shadow: 0 0 10px rgba(57, 119, 237, 0.35);
+}
+
+/* 13. Back to top button */
+.back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1000;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary, #356df3);
+    color: #fff;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.3s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(53, 109, 243, 0.3);
+}
+
+/* 14. Animated skill progress */
+.skill-progress-bar {
+    overflow: hidden;
+}
+
+.skill-progress-bar span {
+    display: block;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 1.2s ease;
+}
+
+.skill-progress-bar.active span {
+    transform: scaleX(1);
+}
+
+/* 15. Certification card hover */
+.certification-card:hover {
+    transform: translateY(-7px) scale(1.01);
+}
+
+/* 16. Navigation active indicator */
+.nav-links a.active {
+    color: var(--primary, #356df3);
+}
+
+/* 17. Footer social hover */
+footer .social-links a:hover {
+    transform: translateY(-5px) rotate(8deg);
+}
+
+/* 18. Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .hero::before,
+    .hero::after {
+        display: none;
+    }
+}
+
+/* 19. Mobile performance */
+@media (max-width: 768px) {
+    .hero::before,
+    .hero::after {
+        filter: blur(50px);
+    }
+
+    .project-card {
+        transform: none !important;
+    }
+
+    .profile-image {
+        animation: profileFloat 6s ease-in-out infinite;
+    }
+}
+

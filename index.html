@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Portfolio of Puchakayala Vignan — Software Engineer specializing in Java, Python, React, and Machine Learning.">
+
+  <meta name="author" content="Puchakayala Vignan">
+
+  <title>Puchakayala Vignan | Software Engineer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/animation.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+      <a href="#home" class="logo">
+        Vignan<span>.</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          ◐
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section id="home" class="hero section">
+
+      <div class="container hero-container">
+
+        <div class="hero-grid">
+
+          <div class="hero-content">
+            <h1>
+              Hi, I'm <span>Puchakayala Vignan</span>
+            </h1>
+
+            <h2 class="hero-role">
+              <span class="hero-role-label">I'm a</span>
+              <span class="typing-text" data-words="Frontend Developer,Backend Developer,Full Stack Web Developer">
+              </span>
+            </h2>
+            <!-- Profile Description -->
+<p class="hero-description">
+    I'm a passionate Software Developer who enjoys building
+    websites and applications. I work with Java, Python, HTML,
+    CSS, JavaScript, and React. I love solving problems, learning
+    new technologies, and turning creative ideas into practical
+    solutions.
+</p>
+          </div>
+
+          <div class="hero-image-wrapper">
+            <div class="hero-image-glow"></div>
+            <div class="profile-decoration"></div>
+
+            <div class="hero-image">
+              <img src="assets/images/profile.jpeg" alt="Puchakayala Vignan" class="profile-image">
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="section" id="about">
+      <div class="container">
+
+        <p class="eyebrow">A little about me</p>
+        <h2>About me</h2>
+
+        <div class="about-content">
+          <p>
+            I'm a B.Tech Information Technology student at
+            CMR Engineering College, graduating in 2027.
+            I enjoy developing software applications and
+            exploring how technology can solve everyday
+            problems.
+          </p>
+
+          <p>
+            During my Software Development Engineer internship
+            at Bluestock Fintech, I worked on Java backend
+            modules, REST APIs, testing, debugging, and
+            collaborative development.
+          </p>
+
+          <p>
+            My interests include software engineering,
+            data structures and algorithms, full-stack
+            development, and machine learning.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= EXPERIENCE SECTION ================= -->
+
+    <section class="section" id="experience">
+      <div class="container">
+
+        <p class="eyebrow">Where I've worked</p>
+        <h2>Experience</h2>
+
+        <article class="experience-card">
+
+          <div class="experience-heading">
+            <div>
+              <h3>Software Development Engineer Intern</h3>
+              <p>Bluestock Fintech</p>
+            </div>
+
+            <span class="date">
+              Jan 2026 – Feb 2026
+            </span>
+          </div>
+
+          <ul>
+            <li>
+              Built 5+ backend modules and REST APIs in Java
+              for core fintech features.
+            </li>
+
+            <li>
+              Collaborated with 4+ developers using
+              Git-based workflows.
+            </li>
+
+            <li>
+              Identified and fixed 20+ issues through
+              testing and debugging.
+            </li>
+
+            <li>
+              Helped deliver 2+ features on schedule.
+            </li>
+          </ul>
+
+          <p class="verification">
+            Certificate ID: BFSD208149
+          </p>
+
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ================= PROJECTS SECTION ================= -->
+
+
+   
+<section id="projects" class="section">
+
+    <div class="section-heading">
+        <span class="section-label">MY WORK</span>
+
+        <h2>Featured Projects</h2>
+
+        <p>
+            Projects that showcase my technical skills,
+            creativity and problem-solving abilities.
+        </p>
+    </div>
+
+    <!-- Project Filters -->
+    <div class="project-filters">
+
+        <button class="filter-btn active" data-filter="All">
+            All Projects
+        </button>
+
+        <button class="filter-btn" data-filter="AI / Machine Learning">
+            AI / ML
+        </button>
+
+        <button class="filter-btn" data-filter="Full-Stack Development">
+            Full Stack
+        </button>
+
+        <button class="filter-btn" data-filter="Backend Development">
+            Backend
+        </button>
+
+        <button class="filter-btn" data-filter="Frontend Development">
+            Frontend
+        </button>
+
+    </div>
+
+    <div id="projects-container" class="projects-grid"></div>
+
+</section>
+
+
+  
+
+
+
+    <!-- ================= SKILLS SECTION ================= -->
+
+    <section class="section" id="skills">
+      <div class="container">
+
+        <p class="eyebrow">My technical toolkit</p>
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill-group">
+            <h3>Programming languages</h3>
+            <div class="skill-tags">
+              <span>Java</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>C</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Frontend development</h3>
+            <div class="skill-tags">
+              <span>React.js</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Backend and databases</h3>
+            <div class="skill-tags">
+              <span>Java Backend</span>
+              <span>MySQL</span>
+              <span>SQL</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>AI and machine learning</h3>
+            <div class="skill-tags">
+              <span>Machine Learning</span>
+              <span>NLP</span>
+              <span>Generative AI</span>
+              <span>PyTorch</span>
+              <span>Scikit-learn</span>
+              <span>Prompt Engineering</span>
+              <span>MCP</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Core concepts</h3>
+            <div class="skill-tags">
+              <span>Data Structures</span>
+              <span>Algorithms</span>
+              <span>Debugging</span>
+              <span>Testing</span>
+              <span>AWS Basics</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <div class="skill-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>VS Code</span>
+              <span>Eclipse</span>
+              <span>Power BI</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= CERTIFICATIONS SECTION ================= -->
+
+    <section class="section" id="certifications">
+      <div class="container">
+
+        <p class="eyebrow">Learning and growth</p>
+        <h2>Certifications</h2>
+
+        <div class="certification-list">
+
+          <article class="certification-item" data-issuer="hackerrank">
+            <div>
+              <h3>Software Engineer Intern</h3>
+              <p>HackerRank · Aug 2025</p>
+            </div>
+            <span>ID: 6826474F9AE8</span>
+          </article>
+
+          <article class="certification-item" data-issuer="jpmorgan">
+            <div>
+              <h3>Software Engineering Job Simulation</h3>
+              <p>JPMorgan Chase · Forage · Aug 2025</p>
+            </div>
+          </article>
+
+          <article class="certification-item" data-issuer="deloitte">
+            <div>
+              <h3>Technology Job Simulation</h3>
+              <p>Deloitte · Forage · Aug 2025</p>
+            </div>
+          </article>
+
+          <article class="certification-item" data-issuer="tcs">
+            <div>
+              <h3>Data Visualisation: Empowering Business with Effective Insights</h3>
+              <p>TCS · Forage · Aug 2025</p>
+            </div>
+          </article>
+
+          <article class="certification-item" data-issuer="nxtwave">
+            <div>
+              <h3>Model Context Protocol (MCP) Project Completion</h3>
+              <p>NxtWave CCBP 4.0 Academy · Aug 2025</p>
+            </div>
+          </article>
+
+          <article class="certification-item" data-issuer="cisco">
+            <div>
+              <h3>Data Science Essentials with Python</h3>
+              <p>Cisco Networking Academy · Jun 2026</p>
+            </div>
+          </article>
+
+          <article class="certification-item" data-issuer="aws">
+            <div>
+              <h3>Foundations of Prompt Engineering</h3>
+              <p>AWS Training & Certification · Jun 2026</p>
+            </div>
+          </article>
+
+          <article class="certification-item" data-issuer="bluestock">
+            <div>
+              <h3>Software Development Engineer Internship</h3>
+              <p>Bluestock Fintech · Feb 2026</p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= EDUCATION & ACHIEVEMENTS ================= -->
+
+    <section class="section" id="education">
+      <div class="container">
+
+        <div class="two-column-section">
+
+          <div>
+            <p class="eyebrow">Academic background</p>
+            <h2>Education</h2>
+
+            <div class="education-item">
+              <h3>CMR Engineering College</h3>
+              <p>B.Tech · Information Technology</p>
+              <span>2023 – 2027 · CGPA 8.6 / 10</span>
+            </div>
+
+            <div class="education-item">
+              <h3>Sri Vijaya Sai Junior College</h3>
+              <p>Intermediate · MPC</p>
+              <span>2021 – 2023 · 834 / 1000</span>
+            </div>
+
+            <div class="education-item">
+              <h3>Vijaya Vidyanikethan High School</h3>
+              <p>Secondary School Certificate</p>
+              <span>2021 · CGPA 10.0</span>
+            </div>
+          </div>
+
+
+          <div>
+            <p class="eyebrow">Beyond academics</p>
+            <h2>Achievements</h2>
+
+            <ul class="achievement-list">
+              <li>
+                Winner — Codestrome 2024 Hackathon.
+              </li>
+
+              <li>
+                Participant — Hack With Hyderabad.
+              </li>
+
+              <li>
+                Active participant in Google Developer
+                Group events.
+              </li>
+
+              <li>
+                Led academic mini-project teams.
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= ASK VIGNAN SECTION ================= -->
+
+    <section class="section" id="ask-vignan">
+      <div class="container">
+
+        <p class="eyebrow">A quick introduction</p>
+        <h2>Ask Vignan</h2>
+
+        <p>
+          Have a question about my experience, projects,
+          or technical skills? Ask away.
+        </p>
+
+        <div class="chat-box">
+
+          <div class="chat-messages" id="chatMessages" aria-live="polite">
+            <div class="chat-message bot-message">
+              Hi! I'm Vignan's portfolio assistant.
+              What would you like to know?
+            </div>
+          </div>
+
+          <div class="chat-suggestions">
+            <button data-question="What did he build at Bluestock?">
+              What did he build at Bluestock?
+            </button>
+
+            <button data-question="Which projects use ML?">
+              Which projects use ML?
+            </button>
+
+            <button data-question="Is he available?">
+              Is he available?
+            </button>
+          </div>
+
+          <form id="chatForm">
+            <label for="chatInput" class="visually-hidden">
+              Ask a question
+            </label>
+
+            <input type="text" id="chatInput" placeholder="Ask a question..." autocomplete="off" required>
+
+            <button type="submit">Send</button>
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="section" id="contact">
+      <div class="container">
+
+        <p class="eyebrow">Let's connect</p>
+        <h2>Contact me</h2>
+
+        <p class="contact-description">
+          Interested in working together or discussing an
+          opportunity? Feel free to reach out.
+        </p>
+
+        <div class="contact-details">
+
+          <div class="contact-item">
+            <span>Email</span>
+            <a href="mailto:puchakayalavignan17@gmail.com">
+              puchakayalavignan17@gmail.com
+            </a>
+            <button class="copy-btn" data-copy="puchakayalavignan17@gmail.com">
+              Copy email
+            </button>
+          </div>
+
+          <div class="contact-item">
+            <span>Phone</span>
+            <a href="tel:+919440853409">
+              +91 9440853409
+            </a>
+            <button class="copy-btn" data-copy="+91 9440853409">
+              Copy phone
+            </button>
+          </div>
+
+          <div class="contact-item">
+            <span>LinkedIn</span>
+            <a href="https://www.linkedin.com/in/vignan-puchakayala-998b62367/" target="_blank"
+              rel="noopener noreferrer">
+              Connect on LinkedIn ↗
+            </a>
+          </div>
+
+        </div>
+
+        <p id="copyStatus" role="status"></p>
+
+        <form id="contactForm" class="contact-form">
+
+          <div>
+            <label for="visitorName">Your name</label>
+            <input type="text" id="visitorName" name="name" placeholder="Enter your name" required>
+          </div>
+
+          <div>
+            <label for="visitorEmail">Your email</label>
+            <input type="email" id="visitorEmail" name="email" placeholder="Enter your email" required>
+          </div>
+
+          <div>
+            <label for="visitorMessage">Message</label>
+            <textarea id="visitorMessage" name="message" rows="5" placeholder="Write your message..."
+              required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Send message
+          </button>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="site-footer">
+    <div class="container">
+
+      <p>
+        Designed and built by Puchakayala Vignan.
+      </p>
+
+      <p>
+        © 2026 All rights reserved.
+      </p>
+
+    </div>
+  </footer>
+
+
+  <!-- JavaScript files -->
+  <script src="./js/data.js"></script>
+<script src="./js/script.js"></script>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress"></div>
+
+<!-- Back To Top -->
+<button class="back-to-top" id="backToTop"
+        aria-label="Back to top">
+    ↑
+</button>
+
+</body>
+
+</html>
